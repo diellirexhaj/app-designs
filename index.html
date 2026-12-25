@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four app designs you can click</title>
+<meta name="description" content="Four engineering tools as clickable designs that really calculate: walking robots, mechanical watches, heat in electronics, camera inspection.">
+<style>
+@font-face{font-family:Inter;src:url(fonts/Inter-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-Medium.ttf);font-weight:500;font-display:swap}
+@font-face{font-family:InterDisplay;src:url(fonts/InterDisplay-Light.ttf);font-weight:300;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{background:#0c0d0e;color:#e9e7e2;font:400 17px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header{max-width:1200px;margin:0 auto;padding:12vh 32px 9vh}
+h1{font:300 clamp(42px,6.4vw,92px)/1.02 InterDisplay,Inter,sans-serif;letter-spacing:-.025em;max-width:13ch}
+header p{max-width:58ch;margin-top:28px;color:#a9a69f}
+header b{color:#e9e7e2;font-weight:500}
+article{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);min-height:74vh;background:var(--ground);color:var(--ink)}
+article:nth-of-type(even){grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
+article:nth-of-type(even) .film{order:2}
+.film{display:block;position:relative;overflow:hidden;background:#000}
+.film video{display:block;width:100%;height:100%;object-fit:cover}
+.text{padding:clamp(28px,4vw,64px);display:flex;flex-direction:column;justify-content:center;gap:20px}
+h2{font:300 clamp(34px,3.6vw,58px)/1.04 InterDisplay,Inter,sans-serif;letter-spacing:-.02em}
+.text p{color:var(--soft);max-width:44ch}
+.links{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.open{background:var(--accent);color:var(--on);padding:12px 22px;border-radius:3px;text-decoration:none;font-weight:500}
+.links a:not(.open){color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--accent,#fff);outline-offset:3px}
+footer{max-width:1200px;margin:0 auto;padding:72px 32px 96px;color:#a9a69f}
+footer a{color:#e9e7e2;text-underline-offset:4px}
+@media(max-width:860px){article,article:nth-of-type(even){grid-template-columns:1fr;min-height:0}article:nth-of-type(even) .film{order:0}.film{aspect-ratio:16/9}header{padding:72px 24px 56px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Four tools, designed before they are built</h1>
+<p>Each one is a single page that <b>really calculates</b>. They are designs, not finished apps: the robots, watches, boards and parts in them are examples. Open one on a computer, click around, type <b>help</b>.</p>
+</header>
+<article style="--ground:#efe9dd;--ink:#1d1a17;--soft:#5f574d;--accent:#c93b16;--on:#fff">
+<a class="film" href="gaitwright/" aria-label="Open Gaitwright"><video src="gaitwright/film.mp4" poster="gaitwright/film.jpg" muted loop playsinline preload="none"></video></a>
+<div class="text"><h2>Gaitwright</h2><p>Draw a walking robot and see it walk. Pull a leg longer, move a step in the time line, swap the motors, send it up the stairs. Then take the plates, the wiring and the code.</p><div class="links"><a class="open" href="gaitwright/">Open the design</a><a href="https://github.com/diellirexhaj/app-designs/blob/main/gaitwright/features.md">All features</a></div></div>
+</article>
+<article style="--ground:#0b1512;--ink:#f1ead6;--soft:#a9b5ae;--accent:#d9b45c;--on:#14110a">
+<a class="film" href="tickwright/" aria-label="Open Tickwright"><video src="tickwright/film.mp4" poster="tickwright/film.jpg" muted loop playsinline preload="none"></video></a>
+<div class="text"><h2>Tickwright</h2><p>Design a mechanical watch and see it tick. It finds the gears for the beat you want, cuts their teeth, times the watch in six positions and draws every part.</p><div class="links"><a class="open" href="tickwright/">Open the design</a><a href="https://github.com/diellirexhaj/app-designs/blob/main/tickwright/features.md">All features</a></div></div>
+</article>
+<article style="--ground:#1a1512;--ink:#f3ece4;--soft:#b0a59b;--accent:#e2511c;--on:#fff">
+<a class="film" href="heatwright/" aria-label="Open Heatwright"><video src="heatwright/film.mp4" poster="heatwright/film.jpg" muted loop playsinline preload="none"></video></a>
+<div class="text"><h2>Heatwright</h2><p>See the heat before you build the box. Air and heat are calculated together, so a fan, a vent or one more fin shows at once which part stays cool.</p><div class="links"><a class="open" href="heatwright/">Open the design</a><a href="https://github.com/diellirexhaj/app-designs/blob/main/heatwright/features.md">All features</a></div></div>
+</article>
+<article style="--ground:#eef1f3;--ink:#0d1012;--soft:#566068;--accent:#0a7a3c;--on:#fff">
+<a class="film" href="sightwright/" aria-label="Open Sightwright"><video src="sightwright/film.mp4" poster="sightwright/film.jpg" muted loop playsinline preload="none"></video></a>
+<div class="text"><h2>Sightwright</h2><p>Teach a camera what a good part looks like. It measures finer than one pixel, learns from good parts only, and throws out the bad one. The parts here are drawn, no camera is connected.</p><div class="links"><a class="open" href="sightwright/">Open the design</a><a href="https://github.com/diellirexhaj/app-designs/blob/main/sightwright/features.md">All features</a></div></div>
+</article>
+<footer>By <a href="https://github.com/diellirexhaj">Dielli Rexhaj</a>. Names are working titles. <a href="https://github.com/diellirexhaj/app-designs">Source on GitHub</a>, MIT.</footer>
+<script>
+// a film plays only while it is on screen, and never for people who asked for less movement
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const seen = new IntersectionObserver(list => { for (const e of list) e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause(); }, { threshold: .35 });
+  document.querySelectorAll('video').forEach(v => seen.observe(v));
+}
+</script>
+</body>
+</html>
